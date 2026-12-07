@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="kmp算法/kmp算法.vcxproj" Id="9f8373cd-14c4-4c7f-a474-fa9a4bb65d63" />
+</Solution>

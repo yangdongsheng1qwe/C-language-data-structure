@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="行逻辑衔接的顺序表/行逻辑衔接的顺序表.vcxproj" />
+</Solution>

@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="图-基础实现/图-基础实现.vcxproj" Id="b34306ba-a9b2-4591-b5e8-6b614e3f4269" />
+</Solution>

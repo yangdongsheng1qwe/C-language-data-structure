@@ -1,0 +1,10 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="双向链表/双向链表.vcxproj" Id="513c911e-7533-4ac1-a25c-39bf2abfedb2" />
+  <Project Path="多项式/多项式.vcxproj" Id="dbf6be2f-a676-48b6-8ecc-5412005a72a0" />
+  <Project Path="数据结构第二章线性表-书/数据结构第二章线性表-书.vcxproj" Id="e65f3038-a6c7-444a-ba10-b959882ea2f2" />
+  <Project Path="链表/链表.vcxproj" Id="31fa13fe-39ac-4c8a-942d-5f75d3d4f131" />
+</Solution>

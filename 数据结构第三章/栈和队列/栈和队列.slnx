@@ -1,0 +1,8 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="栈和队列/栈和队列.vcxproj" Id="5b39afcf-4718-4386-b8ae-c9eb470d3e77" />
+  <Project Path="链式栈/链式栈.vcxproj" Id="ca267763-7619-4cc5-adb5-2e5fda6ae3f6" />
+</Solution>

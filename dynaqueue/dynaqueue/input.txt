@@ -1,0 +1,11 @@
+Normal start line.
+Tab	separated	words compress to single spaces.
+   
+Line with trailing spaces.   
+A 中文 token among English words.
+End of anomalous file
+ 
+
+
+
+

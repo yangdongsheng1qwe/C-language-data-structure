@@ -1,0 +1,22 @@
+# 忽略 Obsidian 配置文件
+.obsidian/
+
+# 忽略那个 44MB 的巨大 PDF 电子书（想传可以用别的方式，别用Git）
+*.pdf
+
+# 忽略 Visual Studio 的隐藏配置文件夹
+.vs/
+.vscode/
+
+# 忽略 C/C++ 编译产生的中间文件和可执行文件
+*.exe
+*.obj
+*.o
+*.pdb
+*.ilk
+*.idb
+*.out
+bin/
+obj/
+Debug/
+Release/

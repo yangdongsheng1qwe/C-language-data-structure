@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="dynaqueue/dynaqueue.vcxproj" Id="d11d9fed-5850-4e72-8c23-96643b656265" />
+</Solution>

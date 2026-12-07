@@ -1,0 +1,9 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="练习题六-1/练习题六-1.vcxproj" />
+  <Project Path="练习题六-2/练习题六-2.vcxproj" />
+  <Project Path="练习题六-3/练习题六-3.vcxproj" />
+</Solution>

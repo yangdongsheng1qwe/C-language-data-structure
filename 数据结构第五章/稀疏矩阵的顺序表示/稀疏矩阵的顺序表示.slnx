@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="稀疏矩阵的顺序表示/稀疏矩阵的顺序表示.vcxproj" Id="277eff06-98ba-4cdf-b6c9-d7697d7484eb" />
+</Solution>

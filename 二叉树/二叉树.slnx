@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="二叉树/二叉树.vcxproj" Id="2186bab9-f41b-4595-9c16-9e2a78fe79f3" />
+</Solution>
